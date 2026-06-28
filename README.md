@@ -15,11 +15,25 @@ It displays estimated reward values for Runeshape and Expedition encounters dire
 * Provides adjustable font scale and positioning options.
 * Includes optional troubleshooting/debug views.
 
-## Installation
+## Automatic installation
+
+1. Open OriathHub.
+2. Go to `Plugins Marketplace`.
+3. Paste the RunePricer repository URL:
+
+```text
+https://github.com/Natsui31/RunePricer
+```
+
+4. Click `Download`.
+5. Wait while OriathHub downloads and installs the plugin.
+6. Enable `RunePricer` from the plugin list.
+
+## Manual Installation
 
 1. Open the latest GitHub Release.
 2. Download the RunePricer ZIP package.
-3. Extract the archive into your OriathHub directory.
+3. Extract the archive into your OriathHub plugins directory.
 4. Restart OriathHub.
 5. Enable `RunePricer` from the plugin list.
 
